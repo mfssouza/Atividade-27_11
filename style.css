@@ -1,8 +1,32 @@
 p
 {
-    
+    color:aqua
 }
 #exemploFonte
 {
     font-size: 32px;
+}
+#primeiroExemploLink
+{
+    color: yellow;
+}
+#segundoExemploLink:visited
+{
+    color: purple;
+}
+#terceiroExemploLink:hover
+{
+    color: red;
+}
+#quartoExemploLink:active
+{
+    color:green;
+}
+body
+{
+    background-color: black;
+}
+body>main
+{
+    color:aqua;
 }
